@@ -1,8 +1,8 @@
 class Kern < Formula
   desc "Designed, interactive web pages from your content, written by AI agents"
   homepage "https://github.com/zeyrie/kern"
-  url "https://github.com/zeyrie/kern/releases/download/v0.2.0/kern-0.2.0.tgz"
-  sha256 "96a02bbb7ad21e7a26e2ef7983d642de63a01559eda6b1a918261ec872e16640"
+  url "https://github.com/zeyrie/kern/releases/download/v0.2.1/kern-0.2.1.tgz"
+  sha256 "16012b00c333c990a13b247adaf4f67d060d197f7d011ec855e02ddfa622ba68"
   license "MIT"
 
   depends_on "node"
@@ -25,6 +25,9 @@ class Kern < Formula
         kern check      lint, build and look at it in a browser
         kern build      the finished page, in dist/
         kern doctor     what works on this machine, and what unblocks the rest
+
+      For agents started outside a project to know Kern:
+        kern skill --global      (again after each upgrade)
 
       More: man kern, kern --help, https://github.com/zeyrie/kern
     EOS
