@@ -1,8 +1,8 @@
 class Kern < Formula
   desc "Designed, interactive web pages from your content, written by AI agents"
   homepage "https://github.com/zeyrie/kern"
-  url "https://github.com/zeyrie/kern/releases/download/v0.2.1/kern-0.2.1.tgz"
-  sha256 "16012b00c333c990a13b247adaf4f67d060d197f7d011ec855e02ddfa622ba68"
+  url "https://github.com/zeyrie/kern/releases/download/v0.2.2/kern-0.2.2.tgz"
+  sha256 "560e33a4694a773282aa6bc3f5a03db7dd5dac2ed30736b1ec07ee3ae83234f5"
   license "MIT"
 
   depends_on "node"
