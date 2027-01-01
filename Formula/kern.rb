@@ -1,8 +1,8 @@
 class Kern < Formula
   desc "Designed, interactive web pages from your content, written by AI agents"
   homepage "https://github.com/zeyrie/kern"
-  url "https://github.com/zeyrie/kern/releases/download/v0.2.2/kern-0.2.2.tgz"
-  sha256 "560e33a4694a773282aa6bc3f5a03db7dd5dac2ed30736b1ec07ee3ae83234f5"
+  url "https://github.com/zeyrie/kern/releases/download/v0.2.3/kern-0.2.3.tgz"
+  sha256 "c44e14cf649d82ccd7796053ccade9c6c2dd2b57692e4d3b1f7fc9349d081a9c"
   license "MIT"
 
   depends_on "node"
@@ -27,7 +27,7 @@ class Kern < Formula
         kern doctor     what works on this machine, and what unblocks the rest
 
       For agents started outside a project to know Kern:
-        kern skill --global      (again after each upgrade)
+        kern skill --global      (once; upgrades keep it current)
 
       More: man kern, kern --help, https://github.com/zeyrie/kern
     EOS
